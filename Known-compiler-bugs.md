@@ -1,3 +1,5 @@
+The table below is based on [this topic][topic].
+
 Description                                                                               | Status
 :-----------------------------------------------------------------------------------------|:-----------
 Returning string literals directly crashes the compiler                                   | [Fixed][1]
@@ -10,6 +12,8 @@ Using the CALL instruction in `#emit` the compiler                              
 Compiler emits incorrect code if a function with tag result is used before it's forwarded | Not Fixed
 Assembly code coming after an if block becomes is merged with the code inside the block   | Not Fixed
 Returning a string from a varadic function causes a run-time crash                        | Not Fixed
+
+[topic]: http://forum.sa-mp.com/showthread.php?t=355877
 
 [1]: https://github.com/Zeex/pawn/commit/6133e9d1835b642c6b314e70a06619d004d6c69a
 [2]: https://github.com/Zeex/pawn/commit/0c8f23453e5ec345fbf9063092c933a745cd5672

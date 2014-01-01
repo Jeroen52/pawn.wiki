@@ -8,7 +8,7 @@ Initializing a global variable with the result of a function call crashes the co
 Calling a native function with SYSREQ.C doesn't work if the function is not used          | Not Fixed
 Getting function address with CONST.pri doesn't work in some cases                        | Not Fixed
 Lines cannot be longer than 512 chracters                                                 | [Fixed][4]
-Using the CALL instruction in `#emit` the compiler                                        | Not Fixed
+Using the CALL instruction in `#emit` crashes the compiler                                | Not Fixed
 Compiler emits incorrect code if a function with tag result is used before it's forwarded | Not Fixed
 Assembly code coming after an if block becomes is merged with the code inside the block   | Not Fixed
 Returning a string from a varadic function causes a run-time crash                        | Not Fixed

@@ -18,5 +18,5 @@ Based on [Known Runtime/Compiler PAWN Bugs][topic] by Y_Less.
 [1]: https://github.com/Zeex/pawn/commit/6133e9d1835b642c6b314e70a06619d004d6c69a
 [2]: https://github.com/Zeex/pawn/commit/0c8f23453e5ec345fbf9063092c933a745cd5672
 [3]: https://github.com/Zeex/pawn/commit/c20d9cb33b45a4ce15f34b4536dd01b8c41ee214
-[4]: https://github.com/Zeex/pawn/blob/patches/line_length.patch
+[6]: https://github.com/Zeex/pawn/blob/patches/line_length.patch
 [topic]: http://forum.sa-mp.com/showthread.php?t=355877

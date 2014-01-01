@@ -10,7 +10,7 @@ Getting function address with CONST.pri doesn't work in some cases              
 Lines cannot be longer than 512 chracters                                                 | [Fixed][6]
 Using the CALL instruction in `#emit` crashes the compiler                                | Not Fixed
 Compiler emits incorrect code if a function with tag result is used before it's forwarded | Not Fixed
-Assembly code coming after an if block becomes is merged with the code inside the block   | Not Fixed
+Assembly code coming after an if block gets merged with the code inside the block   | Not Fixed
 Returning a string from a varadic function causes a run-time crash                        | Not Fixed
 
 Based on [Known Runtime/Compiler PAWN Bugs][topic] by Y_Less.

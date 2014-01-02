@@ -5,10 +5,10 @@ Description                                                                     
 Returning string literals directly crashes the compiler                                   | [Fixed][1]
 Using string literals as values in ternary operator results in a compile error            | [Fixed][2]
 Initializing a global variable with the result of a function call crashes the compiler    | [Fixed][3]
-Calling a native function with SYSREQ.C doesn't work if the function is not used          | Not Fixed
+Calling a native function with SYSREQ.C doesn't work if the function is not used          | [Fixed][4]
 Getting function address with CONST.pri doesn't work in some cases                        | Not Fixed
 Lines cannot be longer than 512 chracters                                                 | [Fixed][6]
-Using the CALL instruction in `#emit` crashes the compiler                                | Not Fixed
+Using the CALL instruction in `#emit` crashes the compiler                                | [Fixed][7]
 Compiler emits incorrect code if a function with tag result is used before it's forwarded | Not Fixed
 Assembly code coming after an if block gets merged with the code inside the block   | Not Fixed
 Returning a string from a varadic function causes a run-time crash                        | Not Fixed
@@ -18,5 +18,7 @@ Based on [Known Runtime/Compiler PAWN Bugs][topic] by Y_Less.
 [1]: https://github.com/Zeex/pawn/commit/6133e9d1835b642c6b314e70a06619d004d6c69a
 [2]: https://github.com/Zeex/pawn/commit/0c8f23453e5ec345fbf9063092c933a745cd5672
 [3]: https://github.com/Zeex/pawn/commit/c20d9cb33b45a4ce15f34b4536dd01b8c41ee214
+[4]: https://github.com/Zeex/pawn/commit/569f8118048f46012c583bb45fb9d59aca6f7114
 [6]: https://github.com/Zeex/pawn/blob/patches/line_length.patch
+[7]: https://github.com/Zeex/pawn/commit/8d238c483007c681f680d91b8656906f01ea7de0
 [topic]: http://forum.sa-mp.com/showthread.php?t=355877

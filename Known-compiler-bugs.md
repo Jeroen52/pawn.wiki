@@ -6,12 +6,12 @@ Returning string literals directly crashes the compiler                         
 Using string literals as values in ternary operator results in a compile error            | [Fixed][2]
 Initializing a global variable with the result of a function call crashes the compiler    | [Fixed][3]
 Calling a native function with SYSREQ.C doesn't work if the function is not used          | [Fixed][4]
-Getting function address with CONST.pri doesn't work in some cases                        | Not Fixed
+Getting function address with CONST.pri doesn't work in some cases                        | Can't Reproduce
 Lines cannot be longer than 512 chracters                                                 | [Fixed][6]
 Using the CALL instruction in `#emit` crashes the compiler                                | [Fixed][7]
 Compiler emits incorrect code if a function with tag result is used before it's forwarded | Not Fixed
 Inline assembly code following an if block gets merged with the code inside the block     | Not Fixed
-Returning a string from a varadic function causes a run-time crash                        | Not Fixed
+Returning a string from a varadic function causes a run-time crash                        | Can't Reproduce
 
 Based on [Known Runtime/Compiler PAWN Bugs][topic] by Y_Less.
 

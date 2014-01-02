@@ -16,7 +16,7 @@ Returning a string from a varadic function causes a run-time crash              
 Based on [Known Runtime/Compiler PAWN Bugs][topic] by Y_Less.
 
 [1]: https://github.com/Zeex/pawn/commit/6133e9d1835b642c6b314e70a06619d004d6c69a
-[2]: https://github.com/Zeex/pawn/commit/0c8f23453e5ec345fbf9063092c933a745cd5672
+[2]: https://github.com/Zeex/pawn/commit/764b373e38a33ccd18b7fd50fc02539f2d60d8b1
 [3]: https://github.com/Zeex/pawn/commit/c20d9cb33b45a4ce15f34b4536dd01b8c41ee214
 [4]: https://github.com/Zeex/pawn/commit/569f8118048f46012c583bb45fb9d59aca6f7114
 [6]: https://github.com/Zeex/pawn/blob/patches/line_length.patch

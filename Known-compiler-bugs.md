@@ -9,7 +9,7 @@ Calling a native function with SYSREQ.C doesn't work if the function is not used
 Compiler generates wrong function addresses for #emit code referencing functions          | [Fixed][5]
 Lines cannot be longer than 512 chracters                                                 | [Fixed][6]
 Using the CALL instruction in #emit crashes the compiler                                  | [Fixed][7]
-Compiler emits incorrect code if a function with tag result is used before it's forwarded | Not Fixed
+Compiler emits incorrect code if a function with tag result is used before it's forwarded | [Fixed][8]
 Inline assembly code following an if block gets merged with the code inside the block     | Not Fixed
 Returning a string from a variadic function causes a run-time crash                       | [Fixed][10]
 
@@ -22,5 +22,6 @@ Based on [Known Runtime/Compiler PAWN Bugs][topic] by Y_Less.
 [6]: https://github.com/Zeex/pawn/blob/patches/line_length.patch
 [5]: https://github.com/Zeex/pawn/commit/eba8474294c1c106dd6e4f62a73160798f16458d
 [7]: https://github.com/Zeex/pawn/commit/8d238c483007c681f680d91b8656906f01ea7de0
+[8]: https://github.com/Zeex/pawn/commit/6592db03fd2ac7969ec983a2ddd1eea6b95f5795
 [10]: https://github.com/Zeex/pawn/commit/1d1244c2f04845051ef94f5455b18703b59e113f
 [topic]: http://forum.sa-mp.com/showthread.php?t=355877

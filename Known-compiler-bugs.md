@@ -7,11 +7,11 @@ Using string literals as values in ternary operator results in a compile error  
 Initializing a global variable with the result of a function call crashes the compiler    | [Fixed][3]
 Calling a native function with SYSREQ.C doesn't work if the function is not used          | [Fixed][4]
 Compiler generates wrong function addresses for #emit code referencing functions          | [Fixed][5]
-Lines cannot be longer than 512 chracters                                                 | [Fixed?][6]
+Lines cannot be longer than 512 chracters                                                 | [Fixed][6]
 Using the CALL instruction in #emit crashes the compiler                                  | [Fixed][7]
 Compiler emits incorrect code if a function with tag result is used before it's forwarded | Not Fixed
 Inline assembly code following an if block gets merged with the code inside the block     | Not Fixed
-Returning a string from a variadic function causes a run-time crash                       | Not Fixed
+Returning a string from a variadic function causes a run-time crash                       | [Fixed][10]
 
 Based on [Known Runtime/Compiler PAWN Bugs][topic] by Y_Less.
 
@@ -22,4 +22,5 @@ Based on [Known Runtime/Compiler PAWN Bugs][topic] by Y_Less.
 [6]: https://github.com/Zeex/pawn/blob/patches/line_length.patch
 [5]: https://github.com/Zeex/pawn/commit/eba8474294c1c106dd6e4f62a73160798f16458d
 [7]: https://github.com/Zeex/pawn/commit/8d238c483007c681f680d91b8656906f01ea7de0
+[10]: https://github.com/Zeex/pawn/commit/e5d1d0fc51471f1fc54e595c4e52b919d5b0c56f
 [topic]: http://forum.sa-mp.com/showthread.php?t=355877

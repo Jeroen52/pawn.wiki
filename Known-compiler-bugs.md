@@ -11,7 +11,7 @@ Lines cannot be longer than 512 chracters                                       
 Using the CALL instruction in #emit crashes the compiler                                  | [Fixed][7]
 Compiler emits incorrect code if a function with tag result is used before it's forwarded | Not Fixed
 Inline assembly code following an if block gets merged with the code inside the block     | Not Fixed
-Returning a string from a variadic function causes a run-time crash                       | Can't Reproduce
+Returning a string from a variadic function causes a run-time crash                       | Not Fixed
 
 Based on [Known Runtime/Compiler PAWN Bugs][topic] by Y_Less.
 

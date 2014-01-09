@@ -16,14 +16,14 @@ Non-existent assembly instructions crash the compiler                           
 
 Based on [Known Runtime/Compiler PAWN Bugs][topic] by Y_Less.
 
-[1]: https://github.com/Zeex/pawn/commit/6133e9d1835b642c6b314e70a06619d004d6c69a
-[2]: https://github.com/Zeex/pawn/commit/764b373e38a33ccd18b7fd50fc02539f2d60d8b1
-[3]: https://github.com/Zeex/pawn/commit/c20d9cb33b45a4ce15f34b4536dd01b8c41ee214
-[4]: https://github.com/Zeex/pawn/commit/569f8118048f46012c583bb45fb9d59aca6f7114
-[6]: https://github.com/Zeex/pawn/blob/patches/line_length.patch
-[5]: https://github.com/Zeex/pawn/commit/eba8474294c1c106dd6e4f62a73160798f16458d
-[7]: https://github.com/Zeex/pawn/commit/8d238c483007c681f680d91b8656906f01ea7de0
-[8]: https://github.com/Zeex/pawn/commit/6592db03fd2ac7969ec983a2ddd1eea6b95f5795
-[10]: https://github.com/Zeex/pawn/commit/1d1244c2f04845051ef94f5455b18703b59e113f
-[11]: https://github.com/Zeex/pawn/commit/80eceb586df6fd4f4999c8ace2c2989dcd9c2785
+[1]: commit/6133e9d1835b642c6b314e70a06619d004d6c69a
+[2]: commit/764b373e38a33ccd18b7fd50fc02539f2d60d8b1
+[3]: commit/c20d9cb33b45a4ce15f34b4536dd01b8c41ee214
+[4]: commit/569f8118048f46012c583bb45fb9d59aca6f7114
+[6]: blob/patches/line_length.patch
+[5]: commit/eba8474294c1c106dd6e4f62a73160798f16458d
+[7]: commit/8d238c483007c681f680d91b8656906f01ea7de0
+[8]: commit/6592db03fd2ac7969ec983a2ddd1eea6b95f5795
+[10]: commit/1d1244c2f04845051ef94f5455b18703b59e113f
+[11]: commit/80eceb586df6fd4f4999c8ace2c2989dcd9c2785
 [topic]: http://forum.sa-mp.com/showthread.php?t=355877

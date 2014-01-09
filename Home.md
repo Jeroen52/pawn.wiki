@@ -1,4 +1,4 @@
-* [Known bugs and their status](Known compiler bugs)
+* [[Bug fixes|Known compiler bugs]]
 * New features
   * Added `#pragma naked`
   * Added `#pragma warning (enable|disable) XXX`

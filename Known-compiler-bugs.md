@@ -1,4 +1,4 @@
-The table contains a brief summary of known compiler bugs and their current status.
+The table contains a brief description of known compiler bugs and their current status.
 
 Description                                                                               | Status
 :-----------------------------------------------------------------------------------------|:-----------

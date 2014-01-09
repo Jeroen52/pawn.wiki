@@ -12,6 +12,7 @@ Using the CALL instruction in #emit crashes the compiler                        
 Compiler emits incorrect code if a function with tag result is used before it's forwarded | [Fixed][8]
 Inline assembly code following an if block gets merged with the code inside the block     | Not Fixed
 Returning a string from a variadic function causes a run-time crash                       | [Fixed][10]
+Non-existent assembly instructions crash the compiler                                     | [Fixed][11]
 
 Based on [Known Runtime/Compiler PAWN Bugs][topic] by Y_Less.
 
@@ -24,4 +25,5 @@ Based on [Known Runtime/Compiler PAWN Bugs][topic] by Y_Less.
 [7]: https://github.com/Zeex/pawn/commit/8d238c483007c681f680d91b8656906f01ea7de0
 [8]: https://github.com/Zeex/pawn/commit/6592db03fd2ac7969ec983a2ddd1eea6b95f5795
 [10]: https://github.com/Zeex/pawn/commit/1d1244c2f04845051ef94f5455b18703b59e113f
+[11]: https://github.com/Zeex/pawn/commit/80eceb586df6fd4f4999c8ace2c2989dcd9c2785
 [topic]: http://forum.sa-mp.com/showthread.php?t=355877

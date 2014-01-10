@@ -4,7 +4,6 @@
   * Added `#pragma warning (enable|disable) XXX`
   * Added `#pragma warning (push|pop)`
   * Added `__line` constant
-  * Added `.pwn` as possible include file extension
   * Added `#warning` directive
 * Other changes
   * Redefined `__Pawn` as `0x030A` (previously was `0x0302`)

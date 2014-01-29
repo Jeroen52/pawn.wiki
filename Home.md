@@ -8,4 +8,4 @@
 * Other changes
   * Redefined `__Pawn` as `0x030A` (previously was `0x0302`)
   * Appended `.samp` to the version string for easy identification
-  * Removed generation of `_inc_XXX` symbols for included files (automatic include guards)aa
+  * Removed generation of `_inc_XXX` symbols for included files (automatic include guards)

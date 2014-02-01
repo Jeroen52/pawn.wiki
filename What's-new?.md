@@ -1,3 +1,18 @@
+Table of contents
+-----------------
+
+* [Bug fixes](#bug-fixes)
+* [Features](#features)
+  * [Preprocessor directives](#preprocessor-directives)
+    * [#pragma naked](pragma-naked)
+    * [#pragma warning](pragma-warning)
+    * [#warning](warning)
+  * [Built-in constants](#built-in-constants)
+    * [__line](__line)
+  * [Other features](#other-features)
+* [Breaking changes](#breaking-changes)
+* [Other changes](#other-changes)
+
 Bug fixes
 ---------
 

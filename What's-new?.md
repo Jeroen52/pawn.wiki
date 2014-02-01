@@ -8,7 +8,7 @@ Table of contents
     * [#pragma warning](pragma-warning)
     * [#warning](warning)
   * [Built-in constants](#built-in-constants)
-    * [__line](__line)
+    * [__line](#__line)
   * [Other features](#other-features)
     * [Trailing comma in array initializers](#trailing-comma-in-array-initialiers)
 * [Breaking changes](#breaking-changes)

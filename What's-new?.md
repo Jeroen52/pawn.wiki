@@ -10,6 +10,7 @@ Table of contents
   * [Built-in constants](#built-in-constants)
     * [__line](__line)
   * [Other features](#other-features)
+    * [Trailing comma in array initializers](#trailing-comma)
 * [Breaking changes](#breaking-changes)
 * [Other changes](#other-changes)
 
@@ -35,13 +36,13 @@ a value, e.g. via `#emit retn`.
 
 This directive comes in two forms:
 
-#### #pragma warning (enable|disable) XXX
+  * `#pragma warning (enable|disable) XXX`
 
   Enable or disable a warning by its number.
 
   Useful for hiding unwanted warnigns that otherwise cannot be fixed.
 
-#### #pragma warning (push|pop)
+  * `#pragma warning (push|pop)`
 
   Save or restore the list of currently disabled warnings.
 

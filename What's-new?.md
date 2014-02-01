@@ -12,7 +12,10 @@ Table of contents
   * [Other features](#other-features)
     * [Trailing comma in array initializers](#trailing-comma-in-array-initialiers)
 * [Breaking changes](#breaking-changes)
+  * [No automatic #include guards](#no-automatic-include-guards)
+  * [New __Pawn value](#new-__pawn_value)
 * [Other changes](#other-changes)
+  * [Version string](#version-string)
 
 Bug fixes
 ---------
@@ -98,16 +101,32 @@ new a[][] = {
 Breaking changes
 ----------------
 
-The following change may break existing code:
+The following changes can break existing code:
 
-* Disabled generation of the `_inc_XXX` symbols for included files (they
-  were buggy and behaved differently on differnt platforms)
+### No automatic #include guards
 
-* Redefined `__Pawn` as `0x030A` (previously was `0x0302`). This can be
-  used to detect this compiler at compile-time
+The automatic generation of `_inc_XXX` symbols was disabled due to their
+inconsistent behavior across platforms. See [#6](../issues/6) for details.
+
+### New __Pawn value
+
+The value of the built-in `__Pawn` constant has been changed from `0x0302` to
+`0x030A` ([#5](../issues/5)). This can be used to detect this compiler at
+compile time and possibly emit different code, for example:
+
+```c++
+#if __Pawn == 0x030A
+  // code here
+#else
+  // alternate code
+#endif
+```
 
 Other changes
 -------------
 
-* Appended `.samp` to the version string to distinguish this compiler from
-  the official one
+### Version string
+
+The compiler version string that can be seen in compile output and in file
+properteis on Windows now ends with `.samp`. This helps distinguish it from
+the official compiler.

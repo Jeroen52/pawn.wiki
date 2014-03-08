@@ -7,7 +7,7 @@ Using string literals as values in ternary operator results in a compile error  
 Initializing a global variable with the result of a function call crashes the compiler    | [Fixed][3]
 Calling a native function with SYSREQ.C doesn't work if the function is not used          | [Fixed][4]
 Compiler generates wrong function addresses for #emit code referencing functions          | [Fixed][5]
-Lines cannot be longer than 512 chracters                                                 | [Fixed][6]
+Lines cannot be longer than 512 chracters                                                 | [Fixed?][6]
 Using the CALL instruction in #emit crashes the compiler                                  | [Fixed][7]
 Compiler emits incorrect code if a function with tag result is used before it's forwarded | [Fixed][8]
 Inline assembly code following an if block gets merged with the code inside the block     | Not Fixed

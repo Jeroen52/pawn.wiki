@@ -108,6 +108,19 @@ The following changes can break existing code:
 The automatic generation of `_inc_XXX` symbols was disabled due to their
 inconsistent behavior across platforms. See [#6](../issues/6) for details.
 
+Now in order to be able to include the same file multiple times (without
+getting multiple symbol definition errors at compile time), you can add
+the following lines at the top of the include file:
+
+```c++
+#if defined name_of_include
+  #endinput
+#endif
+#define name_of_include
+
+// rest of code goes here
+```
+
 ### New __Pawn value
 
 The value of the built-in `__Pawn` constant has been changed from `0x0302` to

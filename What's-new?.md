@@ -101,7 +101,7 @@ new a[][] = {
 Breaking changes
 ----------------
 
-The following changes can break existing code:
+The following changes can break existing code (use -Z to disable them):
 
 ### No automatic #include guards
 

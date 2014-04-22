@@ -9,8 +9,6 @@ Table of contents
     * [#warning](warning)
   * [Built-in constants](#built-in-constants)
     * [__line](#__line)
-  * [Other features](#other-features)
-    * [Trailing comma in array initializers](#trailing-comma-in-array-initialiers)
 * [Breaking changes](#breaking-changes)
   * [No automatic #include guards](#no-automatic-include-guards)
   * [New __Pawn value](#new-__pawn_value)
@@ -84,19 +82,6 @@ warning 237: user warning: Don't include this file
 #### __line
 
 Holds the current line number.
-
-### Other features
-
-#### Trailing comma in array initialiers
-
-It is now allowed to have a final trailing comma in array initializer lists:
-
-```c++
-new a[][] = {
-    {1, 2},
-    {3, 4}, // no error
-};
-```
 
 Breaking changes
 ----------------

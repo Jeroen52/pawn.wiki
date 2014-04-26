@@ -13,7 +13,7 @@ Compiler emits incorrect code if a function with tag result is used before it's 
 Inline assembly code following an if block gets merged with the code inside the block     | Not Fixed
 Returning a string from a variadic function causes a run-time crash                       | [Fixed][10]
 Unrecognized assembly instructions crash the compiler                                     | [Fixed][11]
-Can't have two functions with same name in different files                                | Not Fixed
+Can't have two functions with same name in different files                                | [Fixed][12]
 
 Based on [Known Runtime/Compiler PAWN Bugs][topic] by Y_Less.
 
@@ -27,4 +27,5 @@ Based on [Known Runtime/Compiler PAWN Bugs][topic] by Y_Less.
 [8]: https://github.com/Zeex/pawn/commit/6592db03fd2ac7969ec983a2ddd1eea6b95f5795
 [10]: https://github.com/Zeex/pawn/commit/1d1244c2f04845051ef94f5455b18703b59e113f
 [11]: https://github.com/Zeex/pawn/commit/80eceb586df6fd4f4999c8ace2c2989dcd9c2785
+[12]: https://github.com/Zeex/pawn/commit/e35f9c9a21a6671f1dbf032f8dbcd27145774655
 [topic]: http://forum.sa-mp.com/showthread.php?t=355877

@@ -13,7 +13,7 @@ Compiler emits incorrect code if a function with tag result is used before it's 
 Inline assembly code following an if block gets merged with the code inside the block     | Not Fixed
 Returning a string from a variadic function causes a run-time crash                       | [Fixed][10]
 Unrecognized assembly instructions crash the compiler                                     | [Fixed][11]
-Can't have two functions with same name in different files                                | [Fixed][12]
+Having both static and non-static function with the same name results in an invalid call  | [Fixed][12]
 
 Based on [Known Runtime/Compiler PAWN Bugs][topic] by Y_Less.
 

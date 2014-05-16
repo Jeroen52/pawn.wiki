@@ -13,7 +13,7 @@ Functions with tag result omitted if used before they are forwarded             
 Inline assembly code following a conditional block is not jumped over            | Unresolved
 Returning a string from a variadic function causes a run-time crash              | [Fixed][10]
 Unrecognized assembly instructions crash the compiler                            | [Fixed][11]
-Symbol search prefers global symbols over those scoped to the current file       | [Fixed][12]
+find_symbol() prefers global symbols over those in the current file              | [Fixed][12]
 
 Based on [Known Runtime/Compiler PAWN Bugs][topic] by Y_Less.
 

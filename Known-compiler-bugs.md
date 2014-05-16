@@ -6,11 +6,11 @@ Returning string literals directly crashes the compiler                         
 Using string literals as values in ternary operator results in a compile error   | [Fixed][2]
 Initializing a global variable with a function call crashes the compiler         | [Fixed][3]
 Calling a native function with SYSREQ.C doesn't work if the function is unused   | [Fixed][4]
-Compiler generates wrong function addresses for #emit code referencing functions | [Fixed][5]
+Function names resolve to invalid addresses in #emit code                        | [Fixed][5]
 Lines cannot be longer than 512 chracters                                        | [Fixed?][6]
 Using the CALL instruction in #emit crashes the compiler                         | [Fixed][7]
 Functions with tag result omitted if used before they are forwarded              | [Fixed][8]
-Inline assembly code following a conditional block is not jumped over            | Not Fixed
+Inline assembly code following a conditional block is not jumped over            | Unresolved
 Returning a string from a variadic function causes a run-time crash              | [Fixed][10]
 Unrecognized assembly instructions crash the compiler                            | [Fixed][11]
 Symbol search prefers global symbols over those scoped to the current file       | [Fixed][12]

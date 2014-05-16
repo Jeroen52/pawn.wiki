@@ -5,7 +5,7 @@ Description                                                                     
 Returning string literals directly crashes the compiler                          | [Fixed][1]
 Using string literals as values in ternary operator results in a compile error   | [Fixed][2]
 Initializing a global variable with a function call crashes the compiler         | [Fixed][3]
-Calling a native function with SYSREQ.C doesn't work if the function is unused   | [Fixed][4]
+Calling unused native functions with SYSREQ.C doesn't work                       | [Fixed][4]
 Function names resolve to invalid addresses in #emit code                        | [Fixed][5]
 Lines cannot be longer than 512 chracters                                        | [Fixed?][6]
 Using the CALL instruction in #emit crashes the compiler                         | [Fixed][7]

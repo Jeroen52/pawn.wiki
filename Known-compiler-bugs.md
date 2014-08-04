@@ -18,7 +18,7 @@ The #file directive does not add files to debug info                            
 
 Based on [Known Runtime/Compiler PAWN Bugs][topic] by Y_Less.
 
-*Note:* The list does not include bugs that are not found in the official SA-MP compiler.
+**Note:** This table does not include bugs that are not found in the official SA-MP compiler.
 
 [1]: https://github.com/Zeex/pawn/commit/6133e9d1835b642c6b314e70a06619d004d6c69a
 [2]: https://github.com/Zeex/pawn/commit/764b373e38a33ccd18b7fd50fc02539f2d60d8b1

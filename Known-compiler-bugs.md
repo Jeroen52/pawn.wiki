@@ -15,7 +15,7 @@ Returning a string from a variadic function causes a run-time crash             
 Unrecognized assembly instructions crash the compiler                            | [Fixed][11]
 find_symbol() prefers global symbols over those in the current file              | [Fixed][12]
 The #file directive does not add files to debug info                             | [Fixed][13]
-Preprocessor conditionals do not affect #emit directives                         | Unresolved
+Preprocessor conditionals do not affect #emit directives                         | [Fixed][14]
 
 Based on [Known Runtime/Compiler PAWN Bugs][topic] by Y_Less.
 
@@ -33,4 +33,5 @@ Based on [Known Runtime/Compiler PAWN Bugs][topic] by Y_Less.
 [11]: https://github.com/Zeex/pawn/commit/80eceb586df6fd4f4999c8ace2c2989dcd9c2785
 [12]: https://github.com/Zeex/pawn/commit/e35f9c9a21a6671f1dbf032f8dbcd27145774655
 [13]: https://github.com/Zeex/pawn/commit/e04192699c9c25df7222f2386f5467cd27e09aa6
+[14]: https://github.com/Zeex/pawn/commit/6aa5ae3b00cb7919555200df67d2911a4d6d3643
 [topic]: http://forum.sa-mp.com/showthread.php?t=355877

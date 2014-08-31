@@ -15,7 +15,7 @@ Returning a string from a variadic function causes a run-time crash             
 Unrecognized assembly instructions crash the compiler                            | [Fixed][11]
 find_symbol() prefers global symbols over those in the current file              | [Fixed][12]
 The #file directive does not add files to debug info                             | [Fixed][13]
-Preprocessor conditionals do not affect #emit directives                         | [Fixed][14]
+Conditional compilation doesn't work with #emit directives                       | [Fixed][14]
 
 Based on [Known Runtime/Compiler PAWN Bugs][topic] by Y_Less.
 

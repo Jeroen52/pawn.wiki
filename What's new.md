@@ -91,16 +91,18 @@ The following changes may break existing code (use -Z to disable them):
 ### No automatic #include guards
 
 The automatic generation of `_inc_XXX` symbols was disabled due to their
-inconsistent behavior across platforms. See [#6](../issues/6) for details.
+inconsistent behavior across platforms (Linux vs. Windows). See
+[#6](../issues/6) for details.
 
-Now in order to be able to include the same file multiple times you have
-to add something like this:
+In order to make it possible to include the same file multiple times
+without getting compile errors you can add something like this to your
+include file:
 
 ```c++
-#if defined name_of_include
+#if defined YOUR_INCLUDE_INC
   #endinput
 #endif
-#define name_of_include
+#define YOUR_INCLUDE_INC
 
 // code goes here
 ```

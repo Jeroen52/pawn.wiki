@@ -94,7 +94,7 @@ The automatic generation of `_inc_XXX` symbols was disabled due to their
 inconsistent behavior across platforms. See [#6](../issues/6) for details.
 
 Now in order to be able to include the same file multiple times you have
-to add something along these lines to your include files:
+to add something like this:
 
 ```c++
 #if defined name_of_include

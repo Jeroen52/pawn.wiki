@@ -1,4 +1,4 @@
-Table of contents
+Table of Contents
 -----------------
 
 * [Bug fixes](#bug-fixes)
@@ -11,7 +11,7 @@ Table of contents
     * [__line](#__line)
 * [Breaking changes](#breaking-changes)
   * [No automatic #include guards](#no-automatic-include-guards)
-  * [New __Pawn value](#new-__pawn_value)
+  * [New __Pawn value](#new-__pawn-value)
 * [Other changes](#other-changes)
   * [Version string](#version-string)
 

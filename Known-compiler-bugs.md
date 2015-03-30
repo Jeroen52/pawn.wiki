@@ -7,9 +7,9 @@ Using string literals in ternary operator results in a compile error | [Fixed][2
 Calling a function at global scope crashes the compiler              | [Fixed][3]
 Calling an unused native function with SYSREQ.C doesn't work         | [Fixed][4]
 Function names are resolved to invalid addresses in #emit code       | [Fixed][5]
-Lines cannot be longer than 512 chracters                            | [Fixed?][6]
+Lines cannot be longer than 512 characters                           | [Fixed?][6]
 Using the CALL instruction in #emit crashes the compiler             | [Fixed][7]
-Functions with tag result are skipped if used before forwared        | [Fixed][8]
+Functions with tag result are skipped if used before forwarded       | [Fixed][8]
 Inline assembly following a conditional block becomes part of it     | Unresolved
 Returning a string from a variadic function causes a run-time crash  | [Fixed][10]
 Unrecognized assembly instructions crash the compiler                | [Fixed][11]

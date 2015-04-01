@@ -4,6 +4,7 @@ Table of Contents
 * [Bug fixes](#bug-fixes)
 * [Features](#features)
   * [Preprocessor directives](#preprocessor-directives)
+    * [#pragma compat](pragma-compat)
     * [#pragma naked](pragma-naked)
     * [#pragma warning](pragma-warning)
     * [#warning](warning)
@@ -26,6 +27,12 @@ Features
 
 ### Preprocessor directives
 
+#### #pragma compat
+
+Toggles [[compatibility mode]] on or off.
+
+Note: this pragma will not change the [value of `__Pawn`](#new-__pawn-value).
+
 #### #pragma naked
 
 Suppress the "must return a value" warning for a function.
@@ -41,7 +48,7 @@ This directive comes in two forms:
 
   Enable or disable a warning by its number.
 
-  Useful for hiding unwanted warnigns that otherwise cannot be fixed.
+  Useful for hiding unwanted warnings that otherwise cannot be fixed.
 
   * `#pragma warning (push|pop)`
 

@@ -98,7 +98,7 @@ Backported from Pawn 4.0.
 
 #### Enums and sizeof in default arguments
 
-When you have an enum with a string member
+When you have an enum with an array member
 
 ```pawn
 enum Foo {
@@ -119,8 +119,7 @@ stock f(x[], size = sizeof(x)) {
 }
 ```
 
-it would return the size of that string member as expected, instead of 1 as
-before.
+it would return the size of `b` as expected as opposed to 1 like it was before.
 
 Backported from Pawn 3.3.4058.
 

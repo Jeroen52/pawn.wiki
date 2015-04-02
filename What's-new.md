@@ -113,9 +113,13 @@ and you use it in a function that has a parameter with a default value equal
 to sizeof(other_parameter), for example:
 
 ```pawn
-stock f(x[], size = sizeof(x)) {
+f(x[], size = sizeof(x)) {
     #pragma unused x
     printf("size = %d", size); // size = 10
+}
+
+main() {
+    f(bar[0][b]);
 }
 ```
 

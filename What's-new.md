@@ -10,6 +10,8 @@ Table of Contents
     * [#warning](#warning)
   * [Built-in constants](#built-in-constants)
     * [__line](#__line)
+  * [Other features](#other-features)
+    * [Enums and sizeof in default arguments]
 * [Breaking changes](#breaking-changes)
   * [No automatic #include guards](#no-automatic-include-guards)
   * [New __Pawn value](#new-__pawn-value)
@@ -89,6 +91,38 @@ warning 237: user warning: Don't include this file
 #### __line
 
 The built-in `__line` constant is set to the current line number.
+
+Backported from Pawn 4.0.
+
+### Other features
+
+#### Enums and sizeof in default arguments
+
+When you have an enum with a string member
+
+```pawn
+enum Foo {
+    a,
+    b[10]
+};
+
+new bar[100][Foo];
+```
+
+and you use it in a function that has a parameter with a default value equal
+to sizeof(other_parameter), for example:
+
+```pawn
+stock f(x[], size = sizeof(x)) {
+    #pragma unused x
+    printf("size = %d", size); // size = 10
+}
+```
+
+it would return the size of that string member as expected, instead of 1 as
+before.
+
+Backported from Pawn 3.3.4058.
 
 Breaking changes
 ----------------

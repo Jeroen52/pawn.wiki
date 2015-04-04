@@ -129,19 +129,21 @@ Backported from Pawn 3.3.4058.
 
 #### Progressive initializers for 2d arrays
 
-Initialization of two-dimensional arrays can be continued with an ellipsis operator, similar to one-dimensional arrays. For example, the following code:
+Initialization of two-dimensional arrays can be continued with an ellips operator, similar to one-dimensional arrays. For example, the following code:
 
 ```pawn
-new a[3][4] = {{0, 1, ...}, {0, 2, ...}, ...};
+new a[5][10] = {{0, 1, 2, ...}, {0, 2, 4, ...}, ...};
 ```
 
 is equivalent to:
 
 ```pawn
-new a[3][3] = {
-    {0, 1, 2, 3},
-    {0, 2, 4, 6},
-    {0, 3, 6, 9}
+new a[5][10] = {
+    {0, 1, 2,  3,  4,  5,  6,  7,  8,  9},
+    {0, 2, 4,  6,  8,  10, 12, 14, 16, 18},
+    {0, 3, 6,  9,  12, 15, 18, 21, 24, 27},
+    {0, 4, 8,  12, 16, 20, 24, 28, 32, 36},
+    {0, 5, 10, 15, 20, 25, 30, 35, 40, 45}
 };
 ```
 

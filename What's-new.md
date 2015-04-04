@@ -128,7 +128,7 @@ main() {
 Some might argue that sizeof should return 1 in such cases, since enums are not real structures but just numbers, and `x[0][b]` refers to a single cell, but that is rather counter-intuitive and may lead to hard to find mistakes, such as in this code:
 
 ```pawn
-strcpy(x[b], "some string");
+strcat(x[b], "some string");
 ```
 
 Backported from Pawn 3.3.4058.

@@ -110,7 +110,7 @@ enum Foo {
 new bar[100][Foo];
 ```
 
-and you use it in a function that has a parameter with a default value equal to sizeof(other_parameter), for example:
+and you use it in a function that has a parameter with a default value equal to sizeof(other_parameter). For instance, in the following code:
 
 ```pawn
 f(x[], size = sizeof(x)) {
@@ -123,7 +123,7 @@ main() {
 }
 ```
 
-it would return the size of `b` as expected as opposed to 1 like it was before.
+`size` would be set to the size of `b`, i.e. 10 cells (as you would expect) rather than 1 like with the old compiler.
 
 Backported from Pawn 3.3.4058.
 

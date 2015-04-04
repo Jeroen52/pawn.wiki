@@ -110,8 +110,7 @@ enum Foo {
 new bar[100][Foo];
 ```
 
-and you use it in a function that has a parameter with a default value equal
-to sizeof(other_parameter), for example:
+and you use it in a function that has a parameter with a default value equal to sizeof(other_parameter), for example:
 
 ```pawn
 f(x[], size = sizeof(x)) {
@@ -130,8 +129,7 @@ Backported from Pawn 3.3.4058.
 
 #### Progressive initializers for 2d arrays
 
-Initialization of two-dimensional arrays can be continued with an ellipsis operator,
-similar to one-dimensional arrays. For example, the following code:
+Initialization of two-dimensional arrays can be continued with an ellipsis operator, similar to one-dimensional arrays. For example, the following code:
 
 ```pawn
 new a[3][4] = {{0, 1, ...}, {0, 2, ...}, ...};
@@ -154,13 +152,9 @@ The following changes may break existing code (use -Z to disable them):
 
 ### No automatic #include guards
 
-The automatic generation of `_inc_XXX` symbols was disabled due to their
-inconsistent behavior across platforms (Linux vs. Windows). See
-[#6](../issues/6) for details.
+The automatic generation of `_inc_XXX` symbols was disabled due to their inconsistent behavior across platforms (Linux vs. Windows). See [#6](../issues/6) for details.
 
-In order to make it possible to include the same file multiple times
-without getting compile errors you can add something like this to your
-include file:
+In order to make it possible to include the same file multiple times without getting compile errors you can add something like this to your include file:
 
 ```c++
 #if defined YOUR_INCLUDE_INC
@@ -173,9 +167,7 @@ include file:
 
 ### New __Pawn value
 
-The value of the built-in `__Pawn` constant was changed from `0x0302` to
-`0x030A` ([#5](../issues/5)). This allows you to do detect this compiler
-at compile time:
+The value of the built-in `__Pawn` constant was changed from `0x0302` to `0x030A` ([#5](../issues/5)). This allows you to do detect this compiler at compile time:
 
 ```c++
 #if __Pawn == 0x030A
@@ -190,6 +182,4 @@ Other changes
 
 ### Version string
 
-The compiler version string that can be seen in compile output and in file
-properties on Windows now ends with `.samp`. This helps distinguish this
-compiler from the official one.
+The compiler version string that can be seen in compile output and in file properties on Windows now ends with `.samp`. This helps distinguish this compiler from the official one.

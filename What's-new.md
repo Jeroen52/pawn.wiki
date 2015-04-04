@@ -127,6 +127,25 @@ it would return the size of `b` as expected as opposed to 1 like it was before.
 
 Backported from Pawn 3.3.4058.
 
+#### Progressive initializers for 2d arrays
+
+2d arrays can be initialized with an ellipsis, similar to one-dimensional arrays.
+For example, the following code:
+
+```pawn
+new a[3][4] = {{0, 1, ...}, {0, 2, ...}, ...};
+```
+
+is equivalent to:
+
+```pawn
+new a[3][3] = {
+    {0, 1, 2, 3},
+    {0, 2, 4, 6},
+    {0, 3, 6, 9}
+};
+```
+
 Breaking changes
 ----------------
 

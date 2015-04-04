@@ -12,6 +12,7 @@ Table of Contents
     * [__line](#__line)
   * [Other features](#other-features)
     * [Enums and sizeof in default arguments](#enums-and-sizeof-in-default-arguments)
+    * [Progressive initializers for 2d arrays](#progressive-initializers-for-2d-arrays)
 * [Breaking changes](#breaking-changes)
   * [No automatic #include guards](#no-automatic-include-guards)
   * [New __Pawn value](#new-__pawn-value)
@@ -129,8 +130,8 @@ Backported from Pawn 3.3.4058.
 
 #### Progressive initializers for 2d arrays
 
-2d arrays can be initialized with an ellipsis, similar to one-dimensional arrays.
-For example, the following code:
+Initialization of two-dimensional arrays can be continued with an ellipsis operator,
+similar to one-dimensional arrays. For example, the following code:
 
 ```pawn
 new a[3][4] = {{0, 1, ...}, {0, 2, ...}, ...};

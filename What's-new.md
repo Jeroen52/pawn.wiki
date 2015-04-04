@@ -78,7 +78,7 @@ This works similar to the `#error` directive. For example, compiling a file
 that contains
 
 ```c++
-#pragma warning Don't include this file
+#warning Don't include this file
 ```
 
 would result in

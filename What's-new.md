@@ -10,6 +10,7 @@ Table of Contents
     * [#warning](#warning)
   * [Built-in constants](#built-in-constants)
     * [__line](#__line)
+    * [__compat](#__compat)
   * [Other features](#other-features)
     * [Enums and sizeof in default arguments](#enums-and-sizeof-in-default-arguments)
     * [Progressive initializers for 2d arrays](#progressive-initializers-for-2d-arrays)
@@ -94,6 +95,11 @@ warning 237: user warning: Don't include this file
 The built-in `__line` constant is set to the current line number.
 
 Backported from Pawn 4.0.
+
+#### __compat
+
+Set to `0` if compatibility mode is disabled and any non-zero value
+otherwise.
 
 ### Other features
 

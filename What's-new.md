@@ -98,8 +98,7 @@ Backported from Pawn 4.0.
 
 #### __compat
 
-Set to `0` if compatibility mode is disabled and any non-zero value
-otherwise.
+Set to `0` (zero) if compatibility mode is disabled and any non-zero value otherwise.
 
 ### Other features
 

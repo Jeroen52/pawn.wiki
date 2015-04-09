@@ -104,7 +104,7 @@ Set to `0` (zero) if compatibility mode is disabled and any non-zero value other
 
 #### Enums and sizeof in default arguments
 
-When you have an enum with an array member
+If you have an enum with an array member
 
 ```pawn
 enum Foo {
@@ -115,7 +115,7 @@ enum Foo {
 new bar[100][Foo];
 ```
 
-and you use it in a function that has a parameter with a default value equal to sizeof(other_parameter). For instance, in the following code:
+and you use it in a function that has a parameter with a default value equal to sizeof(other_parameter), for instance:
 
 ```pawn
 f(x[], size = sizeof(x)) {
@@ -128,7 +128,7 @@ main() {
 }
 ```
 
-`size` would be set to the size of `b`, i.e. 10 cells, (as most people would expect) as opposed to 1 cell like with the old compiler.
+here `size` would be set to the size of `b`, i.e. 10 cells, (as most people would expect) as opposed to 1 cell like with the old compiler.
 
 Some might argue that sizeof should return 1 in such cases, since enums are not real structures but just numbers, and `x[0][b]` refers to a single cell, but that is rather counter-intuitive and may lead to hard to find mistakes, such as in this code:
 

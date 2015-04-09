@@ -104,7 +104,7 @@ Set to `0` (zero) if compatibility mode is disabled and any non-zero value other
 
 #### Enums and sizeof in default arguments
 
-If you have an enum with an array member
+If you have an enum where one of the members (fields) is an array:
 
 ```pawn
 enum Foo {
@@ -128,7 +128,7 @@ main() {
 }
 ```
 
-here `size` would be set to the size of `b`, i.e. 10 cells, (as most people would expect) as opposed to 1 cell like with the old compiler.
+the `size` parameter would be set to the size of `b`, i.e. 10 cells, as opposed to 1 cell like with the old compiler.
 
 Some might argue that sizeof should return 1 in such cases, since enums are not real structures but just numbers, and `x[0][b]` refers to a single cell, but that is rather counter-intuitive and may lead to hard to find mistakes, such as in this code:
 

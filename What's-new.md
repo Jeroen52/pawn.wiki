@@ -17,8 +17,6 @@ Table of Contents
 * [Breaking changes](#breaking-changes)
   * [No automatic #include guards](#no-automatic-include-guards)
   * [New __Pawn value](#new-__pawn-value)
-* [Other changes](#other-changes)
-  * [Version string](#version-string)
 
 Bug fixes
 ---------

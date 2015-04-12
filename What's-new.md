@@ -189,10 +189,3 @@ The value of the built-in `__Pawn` constant was changed from `0x0302` to `0x030A
   // alternative code
 #endif
 ```
-
-Other changes
--------------
-
-### Version string
-
-The compiler version string that can be seen in compile output and in file properties on Windows now ends with `.samp`. This helps distinguish this compiler from the official one.

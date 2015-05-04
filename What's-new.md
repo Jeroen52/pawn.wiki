@@ -14,6 +14,7 @@ Table of Contents
   * [Other features](#other-features)
     * [Enums and sizeof in default arguments](#enums-and-sizeof-in-default-arguments)
     * [Progressive initializers for 2d arrays](#progressive-initializers-for-2d-arrays)
+    * [4d arrays](#4d-arrays)
 * [Breaking changes](#breaking-changes)
   * [No automatic #include guards](#no-automatic-include-guards)
   * [New __Pawn value](#new-__pawn-value)
@@ -154,6 +155,15 @@ new a[5][10] = {
     {0, 4, 8,  12, 16, 20, 24, 28, 32, 36},
     {0, 5, 10, 15, 20, 25, 30, 35, 40, 45}
 };
+```
+
+
+#### 4d arrays
+
+It is possible to define arrays with 4 dimensions:
+
+```pawn
+new a[2][3][4][5] = { /* ... */ };
 ```
 
 Breaking changes

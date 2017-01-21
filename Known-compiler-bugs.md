@@ -16,7 +16,7 @@ Unrecognized assembly instructions crash the compiler                | [Fixed][1
 find_symbol() prefers global symbols over ones in the current file   | [Fixed][12]
 The #file directive does not add files to debug info                 | [Fixed][13]
 Conditional compilation doesn't work with #emit directives           | [Fixed][14]
-Negative and floating-point numbers don't work in `#emit`            | Fixed (#128, #133)
+Negative and floating-point numbers don't work in `#emit`            | Fixed ([#128][pr-128], [#133][pr-133])
 
 Based on [Known Runtime/Compiler PAWN Bugs][topic] by Y_Less.
 
@@ -35,4 +35,6 @@ Based on [Known Runtime/Compiler PAWN Bugs][topic] by Y_Less.
 [12]: https://github.com/Zeex/pawn/commit/e35f9c9a21a6671f1dbf032f8dbcd27145774655
 [13]: https://github.com/Zeex/pawn/commit/e04192699c9c25df7222f2386f5467cd27e09aa6
 [14]: https://github.com/Zeex/pawn/commit/6aa5ae3b00cb7919555200df67d2911a4d6d3643
+[pr-128]: https://github.com/Zeex/pawn/pull/128
+[pr-133]: https://github.com/Zeex/pawn/pull/133
 [topic]: http://forum.sa-mp.com/showthread.php?t=355877

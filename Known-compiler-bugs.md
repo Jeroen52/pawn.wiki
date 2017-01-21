@@ -16,6 +16,7 @@ Unrecognized assembly instructions crash the compiler                | [Fixed][1
 find_symbol() prefers global symbols over ones in the current file   | [Fixed][12]
 The #file directive does not add files to debug info                 | [Fixed][13]
 Conditional compilation doesn't work with #emit directives           | [Fixed][14]
+Negative and floating-point numbers don't work in `#emit`            | Fixed (#128, #133)
 
 Based on [Known Runtime/Compiler PAWN Bugs][topic] by Y_Less.
 

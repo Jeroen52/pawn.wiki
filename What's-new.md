@@ -119,7 +119,7 @@ Set to `0` (zero) if compatibility mode is disabled and any non-zero value other
 
 #### __PawnBuild
 
-Compiler build number. For example: if compiler version is `3.10.123` is the `123` part.
+Compiler build number. For example: if compiler version is `3.10.123` this is the `123` part.
 
 ### Other features
 

@@ -14,7 +14,7 @@ Table of Contents
     * [__date](#__date)
     * [__time](#__time)
     * [__compat](#__compat)
-    * [__PawnBuild](#__PawnBuild)
+    * [__PawnBuild](#__pawnbuild)
   * [Other features](#other-features)
     * [Enums and sizeof in default arguments](#enums-and-sizeof-in-default-arguments)
     * [Progressive initializers for 2d arrays](#progressive-initializers-for-2d-arrays)

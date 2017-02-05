@@ -1,7 +1,7 @@
 The table contains a brief description of known compiler bugs and their current status.
 
-Description                                                                      | Status
-:--------------------------------------------------------------------------------|:-----------
+Description                                                          | Status
+:--------------------------------------------------------------------|:-----------
 Returning string literals directly crashes the compiler              | [Fixed][1]
 Using string literals in ternary operator results in a compile error | [Fixed][2]
 Calling a function at global scope crashes the compiler              | [Fixed][3]
@@ -17,8 +17,9 @@ find_symbol() prefers global symbols over ones in the current file   | [Fixed][1
 The #file directive does not add files to debug info                 | [Fixed][13]
 Conditional compilation doesn't work with #emit directives           | [Fixed][14]
 Negative and floating-point numbers don't work in `#emit`            | Fixed ([#128][pr-128], [#133][pr-133])
+Global variables are omitted from AMX even when used without warning | [Fixed][16] ([#131][issue-131])
 
-Based on [Known Runtime/Compiler PAWN Bugs][topic] by Y_Less.
+Originally based on [Known Runtime/Compiler PAWN Bugs][topic] by Y_Less.
 
 **Note:** This table does not include bugs that are not found in the official SA-MP compiler.
 
@@ -37,4 +38,6 @@ Based on [Known Runtime/Compiler PAWN Bugs][topic] by Y_Less.
 [14]: https://github.com/Zeex/pawn/commit/6aa5ae3b00cb7919555200df67d2911a4d6d3643
 [pr-128]: https://github.com/Zeex/pawn/pull/128
 [pr-133]: https://github.com/Zeex/pawn/pull/133
+[16]: https://github.com/Zeex/pawn/commit/f9e9c181dd49aa8c3f7c0b7292dd2dce9f9f4bcf
+[issue-131]: https://github.com/Zeex/pawn/issues/131
 [topic]: http://forum.sa-mp.com/showthread.php?t=355877

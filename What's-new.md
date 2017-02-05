@@ -14,6 +14,7 @@ Table of Contents
     * [__date](#__date)
     * [__time](#__time)
     * [__compat](#__compat)
+    * [__PawnBuild](#__PawnBuild)
   * [Other features](#other-features)
     * [Enums and sizeof in default arguments](#enums-and-sizeof-in-default-arguments)
     * [Progressive initializers for 2d arrays](#progressive-initializers-for-2d-arrays)
@@ -115,6 +116,10 @@ This is the time when the compiler started executing. It doesn't change during c
 #### __compat
 
 Set to `0` (zero) if compatibility mode is disabled and any non-zero value otherwise.
+
+#### __PawnBuild
+
+Compiler build number. For example: if compiler version is `3.10.123` is the `123` part.
 
 ### Other features
 

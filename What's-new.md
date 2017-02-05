@@ -10,6 +10,9 @@ Table of Contents
     * [#warning](#warning)
   * [Built-in constants](#built-in-constants)
     * [__line](#__line)
+    * [__file](#__file)
+    * [__date](#__date)
+    * [__time](#__time)
     * [__compat](#__compat)
   * [Other features](#other-features)
     * [Enums and sizeof in default arguments](#enums-and-sizeof-in-default-arguments)
@@ -94,6 +97,20 @@ warning 237: user warning: Don't include this file
 The built-in `__line` constant is set to the current line number.
 
 Backported from Pawn 4.0.
+
+#### __file
+
+`__file` is always set to the name of the current source code file.
+
+#### __date
+
+Current date. Example: `05 Feb 2017`.
+
+### __time
+
+Current time in 24-hour format. Example: `13:05:24`.
+
+This is the time when the compiler started executing. It doesn't change during compilation, no matter how long it takes.
 
 #### __compat
 

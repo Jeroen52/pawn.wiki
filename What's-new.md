@@ -19,7 +19,7 @@ Table of Contents
     * [Enums and sizeof in default arguments](#enums-and-sizeof-in-default-arguments)
     * [Progressive initializers for 2d arrays](#progressive-initializers-for-2d-arrays)
     * [4d arrays](#4d-arrays)
-    * [__emit operator](#__emit operator)
+    * [__emit operator](#__emit-operator)
 * [Breaking changes](#breaking-changes)
   * [No automatic #include guards](#no-automatic-include-guards)
   * [New __Pawn value](#new-__pawn-value)

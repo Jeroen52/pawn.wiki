@@ -19,6 +19,7 @@ Table of Contents
     * [Enums and sizeof in default arguments](#enums-and-sizeof-in-default-arguments)
     * [Progressive initializers for 2d arrays](#progressive-initializers-for-2d-arrays)
     * [4d arrays](#4d-arrays)
+    * [__emit operator](__emit operator)
 * [Breaking changes](#breaking-changes)
   * [No automatic #include guards](#no-automatic-include-guards)
   * [New __Pawn value](#new-__pawn-value)
@@ -195,6 +196,10 @@ It is possible to define arrays with 4 dimensions:
 ```pawn
 new a[2][3][4][5] = { /* ... */ };
 ```
+
+#### __emit operator
+
+In addition to the `#emit` preprocessor directive there is a new `__emit` operator that has a similar purpose but has a few advantages. For example, it can be used inside expressions or macros. See [this comment](https://github.com/Zeex/pawn/pull/180#issuecomment-323531746) for the full comparison.
 
 Breaking changes
 ----------------

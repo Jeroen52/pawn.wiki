@@ -215,8 +215,7 @@ In addition to the `#emit` preprocessor directive there is a new `__emit` operat
 
 #### Treat warnings as errors
 
-There is a new command line switch `-E` that tells the compiler to treat any warnings as errors. That is, where it would
-normally output a warning it will output an error instead, and the script will not be compiled until you fix the error.
+There is a new command line switch `-E` that tells the compiler to treat any warnings as errors. That is, things that would normally only cause a warning will become compile errors when this option is enabled.
 
 Breaking changes
 ----------------

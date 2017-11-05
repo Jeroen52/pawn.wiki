@@ -21,6 +21,7 @@ Table of Contents
     * [Progressive initializers for 2d arrays](#progressive-initializers-for-2d-arrays)
     * [4d arrays](#4d-arrays)
     * [__emit operator](#__emit-operator)
+    * [Treat warnings as errors](#treat-warnings-as-errors)
 * [Breaking changes](#breaking-changes)
   * [No automatic #include guards](#no-automatic-include-guards)
   * [New __Pawn value](#new-__pawn-value)
@@ -211,6 +212,11 @@ new a[2][3][4][5] = { /* ... */ };
 #### __emit operator
 
 In addition to the `#emit` preprocessor directive there is a new `__emit` operator that has a similar purpose but has a few advantages. For example, it can be used inside expressions or macros. See [this comment](https://github.com/Zeex/pawn/pull/180#issuecomment-323531746) for the full comparison.
+
+#### Treat warnings as errors
+
+There is a new command line switch `-E` that tells the compiler to treat any warnings as errors. That is, where it would
+normally output a warning it will output an error instead, and the script will not be compiled until you fix the error.
 
 Breaking changes
 ----------------

@@ -8,6 +8,7 @@ Table of Contents
     * [#pragma naked](#pragma-naked)
     * [#pragma warning](#pragma-warning)
     * [#warning](#warning)
+    * [#pragma option](#pragma-option)
   * [Built-in constants](#built-in-constants)
     * [__line](#__line)
     * [__file](#__file)
@@ -90,6 +91,16 @@ would result in
 
 ```
 warning 237: user warning: Don't include this file
+```
+
+#### #pragma option
+
+Using `#pragma option` you can pass command line options to the compiler. Examples:
+
+```
+#pragma option -(+
+#pragma option -l
+#pragma option -E
 ```
 
 ### Built-in constants

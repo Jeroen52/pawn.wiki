@@ -104,4 +104,41 @@ Remember that when using `a\b\c/d` the path is `a\b\` and the file is `c/d` (whi
 #include "include2"
 ```
 
-What file will that try and include?  Because `"s"` are used, the final file will be included relative to `dir1\dir2\dir3/include1.inc`'s directory - which is `dir1\dir2\` NOT `dir1\dir2\dir3/`.  If you put `include2` in the same directory as `include1`, then try and include them both in the way it won't work.  This is the reason why in YSI no `impl.inc` files or similar have any includes in them - all inclusions are done from the base file such as `YSI_Storage\y_ini.inc`.
+What file will that try and include?  Because `"` is used, the final file will be included relative to `dir1\dir2\dir3/include1.inc`'s directory - which is `dir1\dir2\` NOT `dir1\dir2\dir3/`.  If you put `include2` in the same directory as `include1`, then try and include them both in the way it won't work.  This is the reason why in YSI no `impl.inc` files or similar have any includes in them - all inclusions are done from the base file such as `YSI_Storage\y_ini.inc`.
+
+Depending on the compiler options and OS, you may already have `\`s in your path even before your first include:
+
+```pawn
+#include <dir_1/include_1>
+```
+
+On windows the compiler will translate that to something like:
+
+```
+C:\sa-mp\pawno\includes\dir_1/include_1
+```
+
+Giving you a mixed separator path immediately.
+
+## Long paths
+
+Given an include of:
+
+```pawn
+#include <dir_1\dir_2/include>
+```
+
+The compiler with automatic include guards will generate the internal symbol `_inc_dir_2/include`.  This can't be removed, as previously mentioned, because this is invalid syntax:
+
+```pawn
+#undef _inc_dir_2/include
+```
+
+However, there is a way around this.  Include guards, like all symbols, are limited to 31 characters (32 including the NULL terminator).  Therefore, if the directory is long enough, the `/` will not appear in the symbol:
+
+```pawn
+#include <dir_1\dir_2__with_a_long_suffix_/include>
+#undef _inc_dir_2__with_a_long_suffix_
+```
+
+The symbol name is truncated (without a warning) to `_inc_` plus the first 26 used characters of the path.

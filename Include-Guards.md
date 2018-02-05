@@ -141,4 +141,17 @@ However, there is a way around this.  Include guards, like all symbols, are limi
 #undef _inc_dir_2__with_a_long_suffix_
 ```
 
-The symbol name is truncated (without a warning) to `_inc_` plus the first 26 used characters of the path.
+The symbol name is truncated (without a warning) to `_inc_` plus the first 26 used characters of the path.  Without 26 leading characters, you will still get a truncation, but in a different place:
+
+```pawn
+#include <dir_1\dir_2_with_a_long_suffix/include>
+#undef _inc_dir_2_with_a_long_suffix/i // Invalid again.
+```
+
+With more than 26 leading characters, you may have different directories and paths that appear to the compiler to be the same:
+
+```pawn
+#include <dir_1\an_even_longer_suffix_on_dir_40/include>
+// This file won't get included because `_inc_an_even_longer_suffix_on_d` already exists.
+#include <dir_1\an_even_longer_suffix_on_dir_30/include>
+```

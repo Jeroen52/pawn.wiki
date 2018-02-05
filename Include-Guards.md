@@ -151,7 +151,7 @@ The symbol name is truncated (without a warning) to `_inc_` plus the first 26 us
 With more than 26 leading characters, you may have different directories and paths that appear to the compiler to be the same:
 
 ```pawn
-#include <dir_1\an_even_longer_suffix_on_dir_40/include>
+#include <dir_1\an_even_longer_suffix_on_dir_40/include_40>
 // This file won't get included because `_inc_an_even_longer_suffix_on_d` already exists.
-#include <dir_1\an_even_longer_suffix_on_dir_30/include>
+#include <dir_1\an_even_longer_suffix_on_dir_30/include_30>
 ```

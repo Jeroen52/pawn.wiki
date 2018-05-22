@@ -1,6 +1,6 @@
 ## Introduction
 
-Include guards in PAWN are a surprisingly complex topic, which have been documented in a few places poorly, but never comprehensively in one place.  Their intricacies are exploited extensively in YSI, which is the reason why `#include <YSI/y_ini>` will fail while `#include <YSI\y_ini>` will work.
+File inclusion and include guards in PAWN are surprisingly complex topics, which have been documented in a few places poorly, but never comprehensively in one place.  Their intricacies are exploited extensively in YSI, which is the reason why `#include <YSI/y_ini>` will fail while `#include <YSI\y_ini>` will work.
 
 ## Simple Includes
 

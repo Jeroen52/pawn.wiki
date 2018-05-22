@@ -1,0 +1,1 @@
+Moved: https://github.com/pawn-lang/compiler/wiki/File-Inclusion

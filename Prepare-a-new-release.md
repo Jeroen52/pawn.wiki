@@ -37,4 +37,4 @@
 
    Both of them will create a draft release with uploads attached, most likely it will be two different drafts so you will have to delete one of them and assign your new release tag to the other one.
 
-7. Add release description - list of noticeable changes, e.g. which bugs have been fixed and what new features have been added
+7. Add release description - list of noticeable changes, e.g. which bugs have been fixed and what new features have been added (preferably with references to corresponding issues if they exist)

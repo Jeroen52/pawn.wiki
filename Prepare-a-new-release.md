@@ -19,6 +19,8 @@
   git tag v3.10.8 -m v3.10.8
   ```
 
+  Annotated tags are better because `git describe` uses them by default to display the current version, e.g. `v3.10.8-33-g2f04b12` (it ignores non-annotated tags unless told otherwise).
+
 4. Push everything to GitHub
 
   ```

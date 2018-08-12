@@ -32,3 +32,9 @@
   git merge master
   git push origin master
   ```
+
+6. Wait for Travis CI and AppVeyor to finish building and uploading archives with binaries to GitHub
+
+   Both of them will create a draft release with uploads attached, most like it will be two different drafts so you will have to delete on of them and assign your new release tag to the other one.
+
+7. Add release description - list of noticeable changes, e.g. which bugs have been fixed and what new features have been added

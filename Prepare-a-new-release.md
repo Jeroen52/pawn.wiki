@@ -1,3 +1,5 @@
+This is just some guidelines on publishing a new release of the compiler.
+
 1. Update the version variables in [source/compiler/CMakeLists.txt](https://github.com/pawn-lang/compiler/blob/master/source/compiler/CMakeLists.txt)
 
   ```cmake

@@ -39,6 +39,4 @@
 
    Both of them will create a draft release with uploads attached, most likely it will be two different drafts so you will have to delete one of them and assign your new release tag to the other one.
 
-   If something goes wrong and Travis CI or AppVeyor can't build/upload a binary package, you can build it manually. On Linux and macOS run `make package`, on Windows build the PACKAGE project in Visual Studio (right-click on it, then click Build).
-
 7. Add release description - list of noticeable changes, e.g. which bugs have been fixed and what new features have been added (preferably with references to corresponding issues if they exist)

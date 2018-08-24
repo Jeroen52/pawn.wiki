@@ -6,7 +6,7 @@ Output assembly listing to `<script_name>.asm` during compilation. You can use t
 
 Debugging level.
 
-The `-d` flag specifies how much debugging information and runtime checks are included in the AMX file headers and the bytecode.
+The `-d` flag specifies how much debug information and runtime checks are included in the AMX file headers and the bytecode.
 
 * `-d0` - no debug symbols and no runtime checks are emitted
 * `-d1` - enables runtime checks such as array bounds checks (allows you to catch out-of-bounds array accesses with crashdetect), but still no debug symbols
@@ -30,7 +30,7 @@ Include directories are the directories where the compiler looks for `#include` 
 Examples:
 
 * `-iC:\Users\user\SA-MP\include`
-* `-i/home/user/SA-MP/include
+* `-i/home/user/SA-MP/include`
 
 **Note**: Don't put a space between the `-i` and the path.
 

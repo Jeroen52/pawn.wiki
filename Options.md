@@ -11,9 +11,9 @@ The `-d` flag specifies how much debugging information and runtime checks are in
 * `-d0` - no debug symbols and no runtime checks are emitted
 * `-d1` - enables runtime checks such as array bounds checks (allows you to catch out-of-bounds array accesses with crashdetect), but still no debug symbols
 * `-d2` - full debug information and all runtime checks
-* `-d3` - same as `-d2` but also disables code optimization (implies `-O0`)
+* `-d3` - same as `-d2` but also disables optimization (implies `-O0`)
 
-To get as much debug information as possible from debugging tools such as [crashdetect](https://github.com/Zeex/samp-plugin-crashdetect) you should use `-d2` or `-d3`. But keep in mind that this makes your AMX file more easily decompilable because it will contains the names of all your functions and variables (among other things).
+To get as much debug information as possible from debugging tools such as [crashdetect](https://github.com/Zeex/samp-plugin-crashdetect) you should use `-d2` or `-d3`. But keep in mind that this makes your AMX file more easily decompilable because it will contain the names of all your functions and variables (among other things).
 
 ## -D<path>
 

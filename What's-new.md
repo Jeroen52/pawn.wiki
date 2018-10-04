@@ -25,6 +25,7 @@ Table of Contents
 * [Breaking changes](#breaking-changes)
   * [No automatic #include guards](#no-automatic-include-guards)
   * [New __Pawn value](#new-__pawn-value)
+  * [const correctness](#const-correctness)
 
 Bug fixes
 ---------
@@ -248,3 +249,54 @@ The value of the built-in `__Pawn` constant was changed from `0x0302` to `0x030A
   // alternative code
 #endif
 ```
+
+### const correctness
+
+const-correctness is checking that arguments to functions (mostly arrays) are `const` when they should be and not when they shouldn't.  The old compiler had a basic version of this - you could not pass an explicitly declared `const` array to a non-const function:
+
+```pawn
+Target(arr[])
+{
+}
+
+Source(const arr[])
+{
+    Target(arr); // Error.
+}
+```
+
+This is an error because you are trying to pass something that can't be modified (that's what `const` means) to a function that might modify it - because the parameter is not marked `const`.  Basically, you can't remove `const` from an array.
+
+As of 3.10.9, several other versions of constantness have been enforced (they were always in the compiler, but commented out):
+
+1) String literals are `const` by default.  They are not variables you can write to, but literally a constant value.  Thus this is no longer valid:
+
+```pawn
+Target(arr[])
+{
+}
+
+Source()
+{
+    Target("Hello"); // This is a constant string, it can't be passed to `Target`.
+}
+```
+
+In both the above examples, the solution is to make `arr` `const` in `Target`:
+
+```pawn
+Target(arr[])
+{
+}
+```
+
+2) If a function takes a non-const array, but doesn't modify it, it could be made `const` and the compiler will give a warning stating this:
+
+```pawn
+Target(arr[])
+{
+    print(arr);
+}
+```
+
+`arr` is only read, not written, so it should be `const`.

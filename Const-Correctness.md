@@ -1,7 +1,13 @@
 # Const Correctness
 
 Compiler version 3.10.9 introduced a new warning related to the correct use of
-`const` in function declarations and definitions. Given that this new warning
+`const` in function declarations and definitions:
+
+```
+warning 239: literal array/string passed to a non-const parameter
+```
+
+Given that this new warning
 reveals previously hidden semantics, users may be confused when seeing this
 warning appear on their code for the first time and this document aims to
 explain what const correctness is, why it exists and how you can write better
